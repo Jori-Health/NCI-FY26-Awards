@@ -672,7 +672,7 @@ Radiation Oncology captured 1 awards in this FY slice. The mechanism mix was con
 | Lung Cancer | Institution | UNIVERSITY OF CALIFORNIA, SAN FRANCISCO | 3 | 3 | anchors a major topic; recognizable institution |
 | Heme Malignancies | Institution | STANFORD UNIVERSITY | 3 | 3 | anchors a major topic; recognizable institution |
 
-## Quality Assurance - How thourough was this analysis? 
+## Quality Assurance - How thorough was this analysis? 
 - PI resolution %: 100.0%
 - Institution resolution %: 100.0%
 - Title resolution %: 100.0%
